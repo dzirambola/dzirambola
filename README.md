@@ -1,5 +1,10 @@
+<br>
 <img width="1280" height="400" alt="github-readme-kapak-siyah" src="https://github.com/user-attachments/assets/6c6cb982-5f95-4496-8065-35c4aca36d8c" />
 
+<br>
+<br>
+<br>
+<br>
 <br>
 
 Merhaba, **dzirambola** Lazcada ateş böceği demek. Karanlıkta küçük ama kendi ışığıyla parlayan bir şey; yaptığım uygulamalarda da, hayatta da aradığım bu. Fotoğrafçı değilim ama fotoğrafta da o ışığı aramayı seviyorum. Bana ulaşmak isterseniz [buralardayım](https://www.dzirambola.com).
