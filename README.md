@@ -1,7 +1,8 @@
-## Hi there 👋
+<img width="1280" height="400" alt="github-readme-kapak-siyah" src="https://github.com/user-attachments/assets/6c6cb982-5f95-4496-8065-35c4aca36d8c" />
 
 <!--
 **dzirambola/dzirambola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi there 👋
 
 Here are some ideas to get you started:
 
